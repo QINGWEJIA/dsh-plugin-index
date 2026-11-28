@@ -23,6 +23,30 @@
           "en": "Loops",
           "zh": "循环"
         }
+      },
+      "terminal": {
+        "title": {
+          "en": "Terminal",
+          "zh": "终端"
+        }
+      },
+      "search": {
+        "title": {
+          "en": "Search",
+          "zh": "搜索"
+        }
+      },
+      "git": {
+        "title": {
+          "en": "Git",
+          "zh": "Git"
+        }
+      },
+      "collaboration": {
+        "title": {
+          "en": "Collaboration",
+          "zh": "协作"
+        }
       }
     }
   },
@@ -72,6 +96,210 @@
         {
           "version": "0.2.2-rc.3",
           "publishTimestamp": 1794556486,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-terminal-bundle",
+      "title": {
+        "en": "Persistent terminals",
+        "zh": "持久终端"
+      },
+      "description": {
+        "en": "Keep shell processes alive across tool calls.",
+        "zh": "为智能体提供以侧栏标签页打开的终端，你可以旁观，也可以直接在其中键入来接管。进程在多次工具调用之间持续运行，因此它可以启动开发服务器或 REPL，稍后再读取输出；它也能读取你自己打开的终端。"
+      },
+      "author": "DeepSeek",
+      "homepage": "https://github.com/deepseek-ai/deepseek-harness#readme",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/terminal-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "labels": [
+          "terminal"
+        ],
+        "keywords": [
+          "terminal",
+          "shell",
+          "process"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007106,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.4",
+          "publishTimestamp": 1794934306,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.3",
+          "publishTimestamp": 1794556522,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-session-search",
+      "title": {
+        "en": "Session search",
+        "zh": "会话搜索"
+      },
+      "description": {
+        "en": "Give Agents tools to search and read earlier sessions from the current workspace.",
+        "zh": "询问以往的工作，例如“上周我们是怎么修好连接池泄漏的？”，智能体会搜索同一工作区的历史会话来回答。"
+      },
+      "author": "DeepSeek",
+      "homepage": "https://github.com/deepseek-ai/deepseek-harness#readme",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/session-search"
+      },
+      "metadata": {
+        "category": "experimental",
+        "labels": [
+          "search"
+        ],
+        "keywords": [
+          "session",
+          "search",
+          "history"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007120,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.4",
+          "publishTimestamp": 1794934325,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.3",
+          "publishTimestamp": 1794556606,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-tool-worktree",
+      "title": {
+        "en": "Git worktrees",
+        "zh": "Git 工作树"
+      },
+      "description": {
+        "en": "Model tool that creates and enters a new Git worktree",
+        "zh": "要求在新分支上工作时，智能体会创建单独的 Git 工作树并在其中继续，你当前的工作树保持原样。"
+      },
+      "author": "DeepSeek",
+      "homepage": "https://github.com/deepseek-ai/deepseek-harness#readme",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/tool-worktree"
+      },
+      "metadata": {
+        "category": "experimental",
+        "labels": [
+          "git"
+        ],
+        "keywords": [
+          "git",
+          "worktree",
+          "branch"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007001,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.4",
+          "publishTimestamp": 1794934378,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.3",
+          "publishTimestamp": 1794556604,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-liveshare",
+      "title": {
+        "en": "LiveShare Session Sharing",
+        "zh": "LiveShare 会话分享"
+      },
+      "description": {
+        "en": "Opt-in LiveShare host bundle: share a Session through a separate Relay at the view or bounded-write tier, with forking and attachment uploads as independent switches.",
+        "zh": "把当前会话分享给同事，对方可在浏览器中驱动该会话、在分享允许写入时修改授权工作区内的文件，或从已完成历史分支出自己的会话。"
+      },
+      "author": "DeepSeek",
+      "homepage": "https://github.com/deepseek-ai/deepseek-harness#readme",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/liveshare"
+      },
+      "metadata": {
+        "category": "experimental",
+        "labels": [
+          "collaboration"
+        ],
+        "keywords": [
+          "liveshare",
+          "share",
+          "collaboration"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007087,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.4",
+          "publishTimestamp": 1794934413,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.3",
+          "publishTimestamp": 1794556545,
           "source": {
             "type": "npm"
           }
